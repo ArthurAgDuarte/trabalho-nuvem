@@ -9,7 +9,7 @@ app.get("/", function(req,res){
 
 //rota do cadastro de cidades
 app.get("/cidades", function(req,res){
-    res.send("<h1>Lista de cidades!</h1>");
+    res.send("<h1>A Lista de cidades!</h1>");
 })
 
 //rota com parametro 
