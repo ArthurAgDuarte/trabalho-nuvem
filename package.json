@@ -15,8 +15,8 @@
     "url": "https://github.com/ArthurAgDuarte/trabalho-nuvem/issues"
   },
   "homepage": "https://github.com/ArthurAgDuarte/trabalho-nuvem#readme",
-  "description": "",
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "description": ""
 }
